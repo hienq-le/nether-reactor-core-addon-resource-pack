@@ -1,0 +1,32 @@
+{
+	"tuning_system_name": "Kidcore Tuning",
+	"octave_theory": true,
+	"solfeggio_frequency_list_in_hertz": [396, 417, 528, 741],
+	"frequency_list":
+	[
+	{"note": "C4",        "frequency_in_hertz": 264},
+	{"note": "C_sharp_4", "frequency_in_hertz": 277.5},
+	{"note": "D4",        "frequency_in_hertz": 297},
+	{"note": "D_sharp_4", "frequency_in_hertz": 315},
+	{"note": "E4",        "frequency_in_hertz": 333},
+	{"note": "F4",        "frequency_in_hertz": 351},
+	{"note": "F_sharp_4", "frequency_in_hertz": 370.5},
+	{"note": "G4",        "frequency_in_hertz": 396},
+	{"note": "G_sharp_4", "frequency_in_hertz": 417},
+	{"note": "A4",        "frequency_in_hertz": 444},
+	{"note": "A_sharp_4", "frequency_in_hertz": 468},
+	{"note": "B4",        "frequency_in_hertz": 499.5},
+	{"note": "C5",        "frequency_in_hertz": 528},
+	{"note": "C_sharp_5", "frequency_in_hertz": 555},
+	{"note": "D5",        "frequency_in_hertz": 594},
+	{"note": "D_sharp_5", "frequency_in_hertz": 630},
+	{"note": "E5",        "frequency_in_hertz": 666},
+	{"note": "F5",        "frequency_in_hertz": 702},
+	{"note": "F_sharp_5", "frequency_in_hertz": 741},
+	{"note": "G5",        "frequency_in_hertz": 792},
+	{"note": "G_sharp_5", "frequency_in_hertz": 834},
+	{"note": "A5",        "frequency_in_hertz": 888},
+	{"note": "A_sharp_5", "frequency_in_hertz": 936},
+	{"note": "B5",        "frequency_in_hertz": 999}
+	]
+}
